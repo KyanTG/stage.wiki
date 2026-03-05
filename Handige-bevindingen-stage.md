@@ -3,3 +3,7 @@
 
 ### **SCSS**
  Mocht je een wordpress site hebben, soms kan je daarin styling aanpassen via code zoals een ul / ol met daarin lis. Normaal als je die wilt centreren blijven de bullet points links staan maar de tekst wel in het midden dit kan je fixen door bijvoorbeeld &:has(li[style="text-align: center;"]) toe te voegen aan de ul & ol.
+
+### **Gemini pro 2.5 vs 3.0** 
+
+https://artificialanalysis.ai/models/comparisons/gemini-3-pro-vs-gemini-2-5-pro

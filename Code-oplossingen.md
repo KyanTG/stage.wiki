@@ -20,3 +20,14 @@ Dit heb ik vervolgens toegevoegd aan mijn code en daaruit is dit gekomen voor de
             const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-].{0,61}[a-zA-Z0-9])?)+$/;
             return FormValidationService.isOptional(this, value) || regex.test(value);
         }, 'Vul een geldig e-mailadres in', 1, true);
+
+Daarbij wordt ook nog deze code gebruikt in twig om dit door te linken, deze code stond er al maar de validator heb ik gemaakt:
+
+   {% macro email(id, name, label, hint, required, placeholder, value, style, validators) %}
+        <input id="{{ id }}"
+               name="{{ name }}"
+               type="email"             {# Vertelt de browser dat dit een email is #}
+               {% if required %}required{% endif %}
+               data-pristine-email       {# Dit koppelt onze TS-validator aan dit veld #}
+        >
+   {% endmacro %}

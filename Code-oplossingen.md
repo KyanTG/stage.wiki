@@ -17,6 +17,6 @@ Ik heb toen gekeken naar welke code erbij stond en dat was dit:
 Dit heb ik vervolgens toegevoegd aan mijn code en daaruit is dit gekomen voor de email validatie
 
         pristine.addValidator('email', function(value: any) {
-            const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]. {0,61}[a-zA-Z0-9])?)+$/;
+            const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-].{0,61}[a-zA-Z0-9])?)+$/;
             return FormValidationService.isOptional(this, value) || regex.test(value);
         }, 'Vul een geldig e-mailadres in', 1, true);

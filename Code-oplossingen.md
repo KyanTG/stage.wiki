@@ -1,33 +1,31 @@
-# Handig voor email validatie
+# Handig voor e-mailvalidatie
 
-Ik heb met behulp van regex een email validatie oplossing gemaakt voor een klant, deze klant kreeg namelijk donaties binnen die nep waren door slechte email validatie zo was er een donatie gedaan met de email e******@gmail.com. In dit project werden er ook al andere validaties gemaakt met regex zoals voor het bedrag van donatie.
+Ik heb met behulp van regex een e-mailvalidatie-oplossing gemaakt voor een klant. Deze klant kreeg namelijk neppe donaties binnen door een te zwakke e-mailvalidatie (zo was er bijvoorbeeld een donatie gedaan met het e-mailadres e******@gmail.com). In dit project werden al andere validaties gedaan met regex, bijvoorbeeld voor het bedrag van de donatie.
 
-Ik heb toen gekeken waar het mee werd gemaakt en hun gebruiken pristine.addValidator met daarin een regix, ik heb toen gekeken naar regix en kwam een stuk code tegen die de volgende oplossingen bieden:
+Ik heb gekeken naar de bestaande setup, waarin pristine.addValidator wordt gebruikt in combinatie met een regex. Om de invoer beter te controleren, ben ik op zoek gegaan naar een strakkere regex. De nieuwe code die ik nu gebruik, biedt de volgende oplossingen:
 
-* The email couldn't start or finish with a dot
-* The email shouldn't contain spaces into the string
-* The email shouldn't contain special chars (<:, *,ecc)
-* The email could contain dots in the middle of mail address before the @
-* The email could contain a double doman ( '.de.org' or similar rarity)
+* Geen spaties of vreemde tekens: Het e-mailadres mag geen spaties of gekke leestekens (zoals <, *, etc.) bevatten. Alleen letters, cijfers en specifiek toegestane tekens zoals _, %, + en - worden geaccepteerd.
 
-Ik heb toen gekeken naar welke code erbij stond en dat was dit:
+* Strikte punt-regels: Punten zijn toegestaan voor het @-teken, maar het adres mag niet met een punt beginnen of eindigen, en mag ook geen twee punten direct achter elkaar bevatten.
 
-/^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)+$/;
+* Ondersteuning voor (sub)domeinen: Het e-mailadres mag dubbele domeinen of subdomeinen bevatten (zoals @mail.bedrijf.nl).
 
-Dit heb ik vervolgens toegevoegd aan mijn code en daaruit is dit gekomen voor de email validatie
+* Verplichte domeinextensie: De domeinnaam moet eindigen op een punt gevolgd door minimaal twee letters (zoals .nl, .com of .org), wat voorkomt dat mensen onvolledige domeinen invullen.
 
-        pristine.addValidator('email', function(value: any) {
-            const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-].{0,61}[a-zA-Z0-9])?)+$/;
-            return FormValidationService.isOptional(this, value) || regex.test(value);
-        }, 'Vul een geldig e-mailadres in', 1, true);
+Dit heb ik vervolgens toegevoegd aan mijn TypeScript/JavaScript-code, wat heeft geleid tot de volgende e-mailvalidator:
 
-Daarbij wordt ook nog deze code gebruikt in twig om dit door te linken, deze code stond er al maar de validator heb ik gemaakt:
+JavaScript
+pristine.addValidator('email', function(value: any) {
+    const regex = /^[a-zA-Z0-9_%+-]+(?:\.[a-zA-Z0-9_%+-]+)*@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*\.[a-zA-Z]{2,}$/;
+    return FormValidationService.isOptional(this, value) || regex.test(value);
+}, 'Vul een geldig e-mailadres in');
+Daarnaast gebruiken we deze code in Twig om het invoerveld aan de logica te koppelen. Deze code stond er al, maar triggert nu onze verbeterde validator dankzij het data-pristine-email attribuut:
 
-   {% macro email(id, name, label, hint, required, placeholder, value, style, validators) %}
-        <input id="{{ id }}"
-               name="{{ name }}"
-               type="email"             {# Vertelt de browser dat dit een email is #}
-               {% if required %}required{% endif %}
-               data-pristine-email       {# Dit koppelt onze TS-validator aan dit veld #}
-        >
-   {% endmacro %}
+Twig
+{% macro email(id, name, label, hint, required, placeholder, value, style, validators) %} 
+    <input id="{{ id }}" name="{{ name }}" type="email" {# Vertelt de browser dat dit een email is #} 
+           {% if required %}required{% endif %} 
+           data-pristine-email {# Dit koppelt onze TS-validator aan dit veld #} 
+    > 
+{% endmacro %}
+Zou je willen dat ik ook nog een korte toelichting schrijf over hoe je deze code het beste kunt testen (bijvoorbeeld met een lijstje van geldige en ongeldige test-e-mailadressen), of is de documentatie zo compleet voor je project?

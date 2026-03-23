@@ -14,7 +14,7 @@ Ik heb gekeken naar de bestaande setup, waarin pristine.addValidator wordt gebru
 
 Dit heb ik vervolgens toegevoegd aan mijn TypeScript/JavaScript-code, wat heeft geleid tot de volgende e-mailvalidator:
 
-JavaScript
+
 pristine.addValidator('email', function(value: any) {
     const regex = /^[a-zA-Z0-9_%+-]+(?:\.[a-zA-Z0-9_%+-]+)*@[a-zA-Z0-9-]+(?:\.[a-zA-Z0-9-]+)*\.[a-zA-Z]{2,}$/;
     return FormValidationService.isOptional(this, value) || regex.test(value);

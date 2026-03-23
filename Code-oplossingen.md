@@ -31,3 +31,39 @@ Daarnaast gebruiken we deze code in Twig om het invoerveld aan de logica te kopp
     > 
 {% endmacro %}
 ```
+
+
+
+#  Ternary Operator
+
+Voor een oud code probleem die ik heb opgelost met een if / ifelse heb ik dat na feedback aangepast naar een Ternary Operator. Dit is een functie die je kan gebruiken om simpele if / ifelse blokken die maar 1 ding checken aan te passen naar simpelere code.
+
+### Oude code:
+
+```
+foreach ( $authors as $author_row ) {
+            $author_post = null;
+
+            if ( is_array($author_row) ) {
+                $author_post = $author_row['author'] ?? null;
+            } else if ( is_object($author_row) ) {
+                $author_post = $author_row;
+            }
+
+            if ($author_post) {
+                $author_schemas[] = self::get_person_schema($author_post);
+            }
+}
+```
+
+### Nieuwe code
+
+```
+foreach ($authors as $author_row) {
+            $author_post = is_array($author_row) ? $author_row['author'] ?? null : $author_row;
+
+            if ($author_post) {
+                $author_schemas[] = self::get_person_schema($author_post);
+            }
+}
+```

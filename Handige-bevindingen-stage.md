@@ -14,4 +14,6 @@ simpelere if & else states die dezelfde functie hebben in sommige gevallen.
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator
 
+Ik heb hieronder gelinkt naar een code oplossing hiervoor die ik heb gemaakt binnen een project om de code zo schoner te houden!
+
 https://github.com/KyanTG/stage/wiki/Code-oplossingen

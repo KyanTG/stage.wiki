@@ -31,5 +31,3 @@ Daarnaast gebruiken we deze code in Twig om het invoerveld aan de logica te kopp
     > 
 {% endmacro %}
 ```
-
-Zou je willen dat ik ook nog een korte toelichting schrijf over hoe je deze code het beste kunt testen (bijvoorbeeld met een lijstje van geldige en ongeldige test-e-mailadressen), of is de documentatie zo compleet voor je project?

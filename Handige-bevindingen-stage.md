@@ -7,3 +7,7 @@
 ### **Gemini pro 2.5 vs 3.0** 
 
 https://artificialanalysis.ai/models/comparisons/gemini-3-pro-vs-gemini-2-5-pro
+
+### Ternary operater ipv if & else typescript
+
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator

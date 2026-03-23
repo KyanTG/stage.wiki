@@ -23,11 +23,13 @@ pristine.addValidator('email', function(value: any) {
 
 Daarnaast gebruiken we deze code in Twig om het invoerveld aan de logica te koppelen. Deze code stond er al, maar triggert nu onze verbeterde validator dankzij het data-pristine-email attribuut:
 
-Twig
+```
 {% macro email(id, name, label, hint, required, placeholder, value, style, validators) %} 
     <input id="{{ id }}" name="{{ name }}" type="email" {# Vertelt de browser dat dit een email is #} 
            {% if required %}required{% endif %} 
            data-pristine-email {# Dit koppelt onze TS-validator aan dit veld #} 
     > 
 {% endmacro %}
+```
+
 Zou je willen dat ik ook nog een korte toelichting schrijf over hoe je deze code het beste kunt testen (bijvoorbeeld met een lijstje van geldige en ongeldige test-e-mailadressen), of is de documentatie zo compleet voor je project?

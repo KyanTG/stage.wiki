@@ -13,3 +13,5 @@ https://artificialanalysis.ai/models/comparisons/gemini-3-pro-vs-gemini-2-5-pro
 simpelere if & else states die dezelfde functie hebben in sommige gevallen.
 
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Conditional_operator
+
+https://github.com/KyanTG/stage/wiki/Code-oplossingen

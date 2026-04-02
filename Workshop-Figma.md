@@ -24,7 +24,7 @@
 Je hebt ook positioning absolute binnen auto-layout, spoort van position: absolute
 
 
-**### KIJK FIGMA VOORBEELD!!**
+** ### KIJK FIGMA VOORBEELD!!**
 
 
 ## Prototyping & Motion:

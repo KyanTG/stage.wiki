@@ -23,8 +23,7 @@
 * **Auto-Layout resizing:** vooral handig bij buttons met hug contents ( als je bv groottes moet aanpassen ).
 Je hebt ook positioning absolute binnen auto-layout, spoort van position: absolute
 
-
-** ### KIJK FIGMA VOORBEELD!!**
+### KIJK FIGMA VOORBEELD!!
 
 
 ## Prototyping & Motion:
@@ -34,4 +33,4 @@ Je hebt ook positioning absolute binnen auto-layout, spoort van position: absolu
 * **Action:** wat er moet gebeuren
 * **Noodle:** geeft connectie door
 
-**## Gemaakte werk terug zien: https://www.figma.com/design/OfEHVUF8WhepOjKVf2LyHq/Figma-Workshop-?node-id=0-1&t=V7Rndxq3CHQm1cqG-1**
+## Gemaakte werk terug zien: https://www.figma.com/design/OfEHVUF8WhepOjKVf2LyHq/Figma-Workshop-?node-id=0-1&t=V7Rndxq3CHQm1cqG-1

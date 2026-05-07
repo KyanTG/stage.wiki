@@ -1,0 +1,21 @@
+Feedback afhankelijk van gesprekken + De Monthlys
+
+Maand 1: ( Februari )
+
+- Weinig feedback over hoe stage verloopt, alles gaat netjes soepel en er is groei te zien niks negatiefs.
+
+Maand 2: ( Maart )
+
+- Gaat steeds beter, efficientie kwa werken kan beter. Werkt wel goed en pakt taken op.
+- Vooruitgang in code kennis gaat vooruit!
+- Ik was het hier mee eens en vroeg aan Anne waarom dit beter kan, wij vonden allebei dat dit een klein beetje kon komen door niet geordend bijhouden waar je mee bezig bent.
+
+Maand 3:
+
+- Groei kwa code gaat omhoog, vooral te zien in PHP & Typescript & SCSS
+- Nog steeds wel soms beter geordend werken, ik vroeg waarom en nog steeds hetzelfde dat ik soms dingen vergeet te verwerken. Nu afgesproken dat ik to-do list maak en daarin opschrijf wat ik aan doen ben en waar ik ben. Ik denk namelijk dat dit mij wel gaat helpen.
+
+Maand 4: ( progress )
+
+- progressie lijkt beter te gaan
+- werkt beter ge-ordent

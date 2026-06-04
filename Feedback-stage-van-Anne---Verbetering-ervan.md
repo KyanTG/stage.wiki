@@ -18,5 +18,6 @@ Maand 3: ( april / mei )
 Maand 4: ( juni )
 
 - Geen groei meer te zien, blijkbaar niet tevreden want alleen negatieve feedback.
-- Ik ben het er niet mee eens en zelf zie ik wel groei, wel gemeld.
+- Ik ben het er niet mee eens en zelf zie ik wel groei, wel gemeld. ( zie zelf nog code groei ).
 - Veel slordigheid fouten, zoals in PR's met grote bestanden. Maarja het gaat beter maar toch blijven ze negatief.
+- Krijgen nu saaie taken, geen grote taken dus weinig motivatie zoals logisch is.

@@ -21,3 +21,4 @@ Maand 4: ( juni )
 - Ik ben het er niet mee eens en zelf zie ik wel groei, wel gemeld. ( zie zelf nog code groei ).
 - Veel slordigheid fouten, zoals in PR's met grote bestanden. Maarja het gaat beter maar toch blijven ze negatief.
 - Krijgen nu saaie taken, geen grote taken dus weinig motivatie zoals logisch is.
+- ToDo lijst vind ik zelf goedgaan ik houdt alles netjes bij en werk productiever, daar zijn ze het wel mee eens.

@@ -10,12 +10,13 @@ Maand 2: ( Maart )
 - Vooruitgang in code kennis gaat vooruit!
 - Ik was het hier mee eens en vroeg aan Anne waarom dit beter kan, wij vonden allebei dat dit een klein beetje kon komen door niet geordend bijhouden waar je mee bezig bent.
 
-Maand 3:
+Maand 3: ( april / mei )
 
 - Groei kwa code gaat omhoog, vooral te zien in PHP & Typescript & SCSS
 - Nog steeds wel soms beter geordend werken, ik vroeg waarom en nog steeds hetzelfde dat ik soms dingen vergeet te verwerken. Nu afgesproken dat ik to-do list maak en daarin opschrijf wat ik aan doen ben en waar ik ben. Ik denk namelijk dat dit mij wel gaat helpen.
 
-Maand 4: ( progress )
+Maand 4: ( juni )
 
-- progressie lijkt beter te gaan
-- werkt beter ge-ordent
+- Geen groei meer te zien, blijkbaar niet tevreden want alleen negatieve feedback.
+- Ik ben het er niet mee eens en zelf zie ik wel groei, wel gemeld.
+- Veel slordigheid fouten, zoals in PR's met grote bestanden. Maarja het gaat beter maar toch blijven ze negatief.
